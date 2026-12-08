@@ -80,16 +80,116 @@ La documentación se desarrolla en la rama documentacion.
 
 ## 9. Configuración de Git
 
-Rommel verificó la instalación de Git mediante RStudio, configuró su nombre de usuario y correo electrónico y comprobó la conexión con el repositorio remoto.
+Rommel verificó la instalación de Git desde RStudio,
+configuró su nombre de usuario y correo electrónico
+y comprobó la conexión con el repositorio.
 
-Verificación de Anderson: pendiente de registrar.
+Anderson también verificó la configuración de Git
+desde su computadora mediante los comandos
+git config user.name y git config user.email.
+Además, comprobó que estaba trabajando en la rama main.
+
+Ambos integrantes comprobaron que RStudio reconocía
+correctamente Git.
 
 ## 10. Verificación de reproducibilidad
 
-Pendiente de realizar desde un clon nuevo del repositorio, después de integrar los cambios en main.
+Para comprobar que el análisis era reproducible,
+ambos integrantes clonaron nuevamente el repositorio
+en sus respectivas computadoras y ejecutaron el comando:
 
-Se registrará el hash del commit comprobado, los resultados obtenidos y la verificación de cada integrante.
+`source("analisis.R")`
+
+Los resultados obtenidos fueron los siguientes:
+
+| Indicador | Rommel | Anderson |
+| --- | --- | --- |
+| Registros originales | 11 | 11 |
+| Registros analizados | 10 | 10 |
+| Registro excluido | E11 | E11 |
+| Correlación de Pearson | 0.9405645 | 0.9405645 |
+| Valor p | 0.0000508 | 0.0000508 |
+| Archivos generados | 4 | 4 |
+| Rama utilizada | main | main |
+
+Hash del commit reproducido por ambos integrantes:
+
+`f29e44f089ff4afaa563e9df10da0625a7182a73`
+
+Comprobamos que los resultados fueron iguales
+en ambas computadoras y que los cuatro archivos
+se generaron automáticamente.
+
+De esta manera, atendimos la recomendación de verificar
+el funcionamiento del código desde una copia nueva
+del repositorio, después de integrar la documentación.
 
 ## 11. Respuestas individuales
 
-Las respuestas individuales de cada integrante se incorporarán antes de la entrega final.
+### Rommel Delgado Sotelo
+
+**1. ¿Qué información permite repetir el análisis
+con los mismos datos y qué habría que hacer para
+estudiar la misma pregunta con datos nuevos?**
+
+Considero que tener los datos originales, el código
+y las instrucciones del README permite que otra
+persona pueda realizar el mismo análisis.
+Si quisiera trabajar con nuevos datos, tendría
+que recolectarlos, organizarlos con la misma
+estructura y verificar que sean correctos antes
+de ejecutar nuevamente el código.
+
+**2. ¿Qué diferencia hay entre un commit y un
+pull request, y cómo ayuda la revisión a detectar
+un problema concreto de reproducibilidad?**
+
+Un commit permite guardar y registrar los cambios
+que realizamos en el proyecto, mientras que un pull
+request permite solicitar que esos cambios se
+incorporen a otra rama.
+
+La revisión ayuda a identificar errores, por ejemplo,
+si el código depende de una carpeta que solamente
+existe en mi computadora y no funciona en otra.
+
+### AndersonGVigo
+
+**1. ¿Qué información permite repetir el análisis
+con los mismos datos y qué habría que hacer para
+estudiar la misma pregunta con datos nuevos?**
+
+Para repetir el análisis necesitamos contar con
+la base de datos, el script de R y las instrucciones
+de ejecución. También es importante conocer
+la versión del programa utilizado.
+
+Si trabajamos con nuevos datos, debemos comprobar
+que tengan las mismas variables, revisar los valores
+faltantes y volver a ejecutar el análisis para
+interpretar los nuevos resultados.
+
+**2. ¿Qué diferencia hay entre un commit y un
+pull request, y cómo ayuda la revisión a detectar
+un problema concreto de reproducibilidad?**
+
+El commit registra los cambios que hacemos durante
+el desarrollo del trabajo. El pull request permite
+compartir esos cambios para que otra persona pueda
+revisarlos antes de integrarlos a la rama principal.
+
+Por ejemplo, mediante una revisión podemos detectar
+que faltan instrucciones para ejecutar el código
+o que algún archivo necesario no está incluido
+en el repositorio.
+
+## 12. Evidencias de colaboración
+
+- Pull Request de análisis:
+  https://github.com/RommelDSotelo/Actividad-Semana-15/pull/1
+
+- Pull Request de documentación:
+  https://github.com/RommelDSotelo/Actividad-Semana-15/pull/2
+
+Ambos pull requests fueron revisados, aprobados
+e integrados en la rama main.
